@@ -10,6 +10,7 @@ public class Demo {
 		list.add("Banglore");
 		list.add("Delhi");
 		list.add("Chennai");
+		list.remove(1);
 		list.add("Prayagraj");
 		list.add("Mysore");
 		list.add("kannur");
