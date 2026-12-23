@@ -14,16 +14,17 @@ public class Driver {
 		// Also you can count the number as well(total)/ print
 
 		List<Integer> input = Arrays.asList(2, 3, 4, 6, 8, 6, 1);
-		
-		Stream<Integer> stream = input.stream(); //stream
-		
+
+		Stream<Integer> stream = input.stream(); // stream
+
 		Stream<Integer> stream1 = input.stream();
-		
-		List<Integer> output = input.stream().filter(n -> n % 2 == 0).map(n -> n * 5).collect(Collectors.toList());
+
+		List<Integer> output = input.stream().filter(n -> n % 2 == 0).map(n -> n *5).collect(Collectors.toList());
 		System.out.println(output);
-		
-		//input.stream().filter(n -> n % 2 == 0).map(n -> n * 5).forEach(n -> System.out.println(n));
-		
+
+		// input.stream().filter(n -> n % 2 == 0).map(n -> n * 5).forEach(n ->
+		// System.out.println(n));
+
 		long total = stream.filter(n -> n % 2 == 0).map(n -> n * 5).count();
 		System.out.println(total);
 	}
