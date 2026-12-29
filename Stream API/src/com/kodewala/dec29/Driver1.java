@@ -15,3 +15,4 @@ public class Driver1 {
 		System.out.println(output);
 	}
 }
+//finding the first non repeating character of element "swiss".
