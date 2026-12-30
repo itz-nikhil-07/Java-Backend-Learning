@@ -16,3 +16,5 @@ public class Demo {
 	}
 
 }
+//main thread is calling the main method
+//system will automatically decide like how many threads to use 
